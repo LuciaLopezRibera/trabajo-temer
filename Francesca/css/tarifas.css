@@ -33,6 +33,10 @@ button:hover {
   margin-bottom: 15px;
 }
 
+#boton-equipos{
+  margin-top: 10px;
+}
+
 /* ---------- Tablas ---------- */
 table {
   border-collapse: collapse;

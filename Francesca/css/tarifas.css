@@ -1,5 +1,9 @@
 /*Hoja estilos tarifas. Responsable: Francesca González Marcet*/
 
+/*---------- Título----------*/
+h2{
+  margin-top: 30px
+}
 
 /* ---------- Botones ---------- */
 .boton,

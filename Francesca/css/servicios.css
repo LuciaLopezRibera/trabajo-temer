@@ -23,31 +23,70 @@ button:hover {
   color: #ffffff;
 }
 
-
-/*---------*/
+/*---------- Título----------*/
+h2{
+  margin-top: 80px
+}
+/*----------  ----------*/
 .texto{
   margin-top: 20px;
   margin-bottom: 20px;
 }
 
-.equipos {
+.selector-equipos { 
   display: flex;
-  flex-wrap: wrap;
   gap: 20px;
   align-items: flex-start;
 }
 
-.tarjeta {
+.lista-equipos { /*Los nombres de los equipos aparecen en un acolumna a la izquierda*/
   width: 30%;
-  background-color: #ffffff;
-  border: 2px solid #bfe0c4;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.nombre-equipo {
+  color: #2e5e46;
+  padding: 20px;
+  font-weight: 700;
+  transition: background-color 0.3s;
+}
+
+.nombre-equipo:hover{
+  background-color: #9cc488;
+  padding: 20px;
+  font-weight: 700;
+}
+
+.zona-equipo {
+  width: 70%;
+  min-height: 200px;
+  background-color: #eeeeee;
+  border: 3px dashed #9cc488;
   border-radius: 20px;
   padding: 20px;
   text-align: center;
-  word-wrap: break-word;
+  display: flex; /*para poder centrar el aviso*/
+  flex-direction: column;
 }
 
-.tarjeta img {
-  height: 250px;
-  max-width: 100%;
+.aviso{
+  color: #666666;
+  margin: auto;
+}
+
+.contenido-ficha {
+  display: flex;
+  gap: 20px;
+  text-align: left;
+}
+
+.imagen-equipo {
+  width: 40%;
+}
+
+.imagen-equipo img {
+  width: 100%;
+  height: auto;
 }

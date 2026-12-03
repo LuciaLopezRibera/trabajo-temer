@@ -22,7 +22,7 @@ formulario.addEventListener("submit", function(evento){
     let usuario = document.getElementById("usuario");
     let contrasena = document.getElementById("contrasena");
 
-    for (let i=0; i<=base_usuarios.length;i++){ 
+    for (let i=0; i<base_usuarios.length;i++){ 
         if (base_usuarios[i]===usuario.value){ // compruebo si el usario y contraseña coincide con los almacenados
             if (base_contrasenas[i]===contrasena.value){ // importante que tengan el mismo indice i para que sea la misma pareja usuario/contraseña
                 validacion=1;
